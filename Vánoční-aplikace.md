@@ -673,5 +673,5 @@ class MainActivity : AppCompatActivity() {
     data class Question(val text: String, val options: List<String>, val correctAnswer: Int)
 }
 
-
 ```
+## Nyní nám aplikace funguje a my si můžeme užít svátky klidu a pohody 🎄
